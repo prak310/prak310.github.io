@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prakalya Madupu | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbfbfd;
+    --ink: #14213d;
+    --muted: #5b6475;
+    --line: #dfe3ec;
+    --accent: #2a5bd7;
+    --mark: #ffe58a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1624;
+      --ink: #eef1f8;
+      --muted: #9aa5ba;
+      --line: #25304a;
+      --accent: #7ea2ff;
+      --mark: #5a4a10;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+  }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+
+  nav { padding: 20px 0; border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; gap: 24px; justify-content: flex-end; }
+  nav a { color: var(--muted); text-decoration: none; font-weight: 500; }
+  nav a:hover { color: var(--ink); }
+
+  header { padding: 96px 0 72px; }
+  h1 {
+    font-size: clamp(2.8rem, 9vw, 5rem);
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+    margin: 0 0 20px;
+  }
+  h1 span { background: linear-gradient(transparent 62%, var(--mark) 62%); }
+  .lead { font-size: 1.2rem; color: var(--muted); max-width: 34em; margin: 0 0 28px; }
+  .btn {
+    display: inline-block; padding: 12px 22px; border-radius: 8px;
+    background: var(--accent); color: #fff; font-weight: 700; text-decoration: none;
+  }
+  .btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+  section { padding: 48px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 1.5rem; margin: 0 0 20px; letter-spacing: -0.01em; }
+  p { margin: 0 0 14px; }
+
+  .skills { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 0; list-style: none; }
+  .skills li { border: 1px solid var(--line); border-radius: 999px; padding: 6px 16px; font-weight: 500; }
+
+  .project { padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .project:last-child { border-bottom: 0; }
+  .project h3 { margin: 0 0 6px; font-size: 1.1rem; }
+  .project p { color: var(--muted); margin: 0 0 6px; }
+
+  footer { padding: 40px 0 64px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <h1>Hi, I'm <span>Prakalya Madupu</span>.</h1>
+    <p class="lead">I'm a computer science student who likes understanding how computers work, from the processor up to machine learning.</p>
+    <a class="btn" href="#contact">Get in touch</a>
+  </div>
+</header>
+
+<main>
+  <section id="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <p>I'm a student from Amaravati, Andhra Pradesh. I'm studying computer organization, microprocessors and algorithms, and I'm learning machine learning on the side.</p>
+      <p>I'm looking for a machine learning internship for summer 2027.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>Python</li>
+        <li>8086 Assembly</li>
+        <li>Algorithms</li>
+        <li>Git and GitHub</li>
+        <li>HTML and CSS</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="project">
+        <h3>My first repository</h3>
+        <p>Intro class project to learn Git and GitHub.</p>
+        <a href="https://github.com/prak310">View on GitHub</a>
+      </div>
+      <div class="project">
+        <h3>8086 assembly programs</h3>
+        <p>Practice programs on byte swapping, loops and shift instructions.</p>
+      </div>
+      <div class="project">
+        <h3>Your next project</h3>
+        <p>Add a short line about what you built and what you learned.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:balaji.24bce7412@vitapstudent.ac.in">keshav.24bce7187@vitapstudent.ac.in</a></p>
+      <p>GitHub: <a href="https://github.com/prak310">github.com/prak310</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Prakalya Madupu</div>
+</footer>
+
+</body>
+</html>
